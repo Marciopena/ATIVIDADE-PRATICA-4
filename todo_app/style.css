@@ -1,0 +1,107 @@
+/* Reset e corpo */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body.app-body { background:#e9ebee; min-height:100vh; color:#1c1e21; }
+
+/* Navbar estilo Facebook */
+.navbar {
+    background:#4267B2;
+    padding:12px 20px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    border-bottom:1px solid #ddd;
+}
+.navbar a {
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    padding:8px 12px;
+    border-radius:6px;
+    transition: background 0.3s;
+}
+.navbar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Cabeçalho */
+h1,h2 { text-align:center; margin:20px 0; font-weight:600; }
+
+/* Forms */
+.form-tarefa, .form-login, .form-register {
+    max-width:450px;
+    margin:20px auto;
+    display:flex;
+    flex-direction:column;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s;
+}
+.form-tarefa:hover, .form-login:hover, .form-register:hover {
+    box-shadow:0 6px 15px rgba(0,0,0,0.12);
+}
+.form-tarefa input, .form-tarefa textarea, .form-tarefa select, .form-tarefa button,
+.form-login input, .form-login button,
+.form-register input, .form-register button {
+    margin:10px 0;
+    padding:12px 15px;
+    border-radius:8px;
+    border:1px solid #ccd0d5;
+    font-size:15px;
+}
+button {
+    background:#1877f2;
+    color:#fff;
+    font-weight:bold;
+    border:none;
+    cursor:pointer;
+    transition: background 0.3s;
+}
+button:hover { background:#165ecc; }
+
+/* Tabela de tarefas */
+table {
+    width:90%;
+    margin:25px auto;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+th, td { padding:15px; text-align:left; font-size:14px; }
+th { background:#f5f6f7; color:#606770; }
+tr:nth-child(even) { background:#f5f6f7; }
+tr:hover { background:#e1e3e6; }
+
+/* Alertas */
+.alert { max-width:450px; margin:15px auto; padding:12px; background:#42b72a; color:#fff; text-align:center; border-radius:8px; font-weight:500; }
+
+/* Modal */
+.modal { display:none; position:fixed; z-index:10; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.6); justify-content:center; align-items:center; }
+.modal-content { background:#fff; padding:25px; border-radius:12px; width:90%; max-width:450px; box-shadow:0 6px 15px rgba(0,0,0,0.1); }
+.close { float:right; font-size:24px; cursor:pointer; color:#606770; transition: color 0.2s; }
+.close:hover { color:#000; }
+
+/* Inputs e botões modal */
+#formEditar input, #formEditar textarea, #formEditar button { width:100%; margin:10px 0; padding:12px 15px; border-radius:8px; border:1px solid #ccd0d5; font-size:14px; }
+#formEditar button { background:#1877f2; color:#fff; border:none; cursor:pointer; transition: background 0.3s; }
+#formEditar button:hover { background:#165ecc; }
+
+/* Responsividade */
+@media(max-width:500px){
+    .navbar { flex-direction:column; gap:10px; }
+    table, .form-tarefa, .form-login, .form-register, .modal-content { width:95%; }
+}
+.chart-container {
+    width: 100%;
+    max-width: 500px;  /* Largura máxima do gráfico */
+    height: 300px;     /* Altura fixa */
+    margin: 20px auto; /* Centraliza na tela */
+    background:#fff;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
